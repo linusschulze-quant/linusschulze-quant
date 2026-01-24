@@ -3,7 +3,7 @@
 I'm a 15-year-old student from Germany passionate about **Finance, Economics, and Quantitative Analysis**.  
 I enjoy exploring financial markets and building tools to analyze companies, portfolios, and macroeconomic trends using **Python**.  
 
-I am also learning **SQL** and **C++** to expand my programming toolkit and plan to study **Economics at Harvard or Wharton** in the future.  
+I am also learning **SQL** and **C++** to expand my programming toolkit and I am preparing to pursue higher education in Economics at a leading university.  
 
 ---
 
