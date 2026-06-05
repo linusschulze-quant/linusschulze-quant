@@ -24,7 +24,7 @@ I work on projects across multiple areas of finance and economics:
   - Includes a **Risk-Reward Ratio (CRV) analysis** using historical EV/EBITDA and PE multiples  
   - Evaluates company fundamentals, margins, returns, and valuation metrics  
 
-> More projects coming soon covering macroeconomics, technical analysis, and research!
+> More projects coming soon covering macroeconomics, and research!
 
 ---
 
